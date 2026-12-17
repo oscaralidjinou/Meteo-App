@@ -22,7 +22,7 @@ function App() {
     try {
     
         const response = await axios.get(
-            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=50d3a31090599c2f37c83b1f2932632d`
+            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${process.env.REACT_APP_OPENWEATHER_KEY}`
         );
 
         setWeatherData(response.data);
